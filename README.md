@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://nrmlss-fashion.vercel.app" target="_blank">
     <img
-      src="https://img.shields.io/badge/Live_Demo-nrmlss-fashion.vercel.app-8B7355?style=for-the-badge&logo=vercel&logoColor=white"
+      src="https://img.shields.io/badge/Live_Demo-nrmlss--fashion.vercel.app-8B7355?style=for-the-badge&logo=vercel&logoColor=white"
       alt="Live Demo"
     />
   </a>
